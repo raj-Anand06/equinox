@@ -1,0 +1,13 @@
+{
+    "framework": "vite",
+    "rewrites": [
+        {
+            "source": "/backend/:path*",
+            "destination": "https://equinox0-api.vercel.app/:path*"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
